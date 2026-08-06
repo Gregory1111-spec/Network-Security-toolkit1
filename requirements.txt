@@ -1,0 +1,5 @@
+scapy
+streamlit
+pandas
+plotly
+pyyaml
